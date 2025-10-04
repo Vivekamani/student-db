@@ -1,0 +1,100 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a3a7ad;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Form Title */
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* Table Layout for Two Columns */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Table Cells */
+td {
+    padding: 15px;
+    vertical-align: top;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="tel"],
+select 
+{
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
+textarea
+{
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #59a353;
+    color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+   
+}
+
+button:hover {
+    background-color: #127c17;
+}
+
+button[type="reset"] {
+    background-color: #c45d59;
+}
+
+button[type="reset"]:hover {
+    background-color: #c9302c;
+}
+
+
+
